@@ -1,0 +1,76 @@
+Separate local registry ZIP comparison / Linux arm64 / vendor/bin/phpunit --filter testWhereNot$ tests/QueryTest.php
+
+13.45.0 / SHA-256 of 116 sorted-key non-Laravel lock records: fc2e5828b34ba454d5830620e4d16959ce34fb418c708dc9967283172de24305
+name     : laravel/framework
+descrip. : The Laravel Framework.
+keywords : framework, laravel
+versions : * v13.45.0
+released : 2026-12-01, last week
+type     : library
+license  : MIT License (MIT) (OSI approved) https://spdx.org/licenses/MIT.html#licenseText
+homepage : https://laravel.com
+source   : [git] https://github.com/laravel/framework.git d511e1f6376ba37d2de4bd30cefc4acbd1b800ea
+dist     : [zip] https://api.github.com/repos/laravel/framework/zipball/d511e1f6376ba37d2de4bd30cefc4acbd1b800ea d511e1f6376ba37d2de4bd30cefc4acbd1b800ea
+path     : /work/vendor/laravel/framework
+names    : laravel/framework, psr/container-implementation, psr/log-implementation, psr/simple-cache-implementation, illuminate/auth, illuminate/broadcasting, illuminate/bus, illuminate/cache, illuminate/collections, illuminate/concurrency, illuminate/conditionable, illuminate/config, illuminate/console, illuminate/container, illuminate/contracts, illuminate/cookie, illuminate/database, illuminate/encryption, illuminate/events, illuminate/filesystem, illuminate/hashing, illuminate/http, illuminate/image, illuminate/json-schema, illuminate/log, illuminate/macroable, illuminate/mail, illuminate/notifications, illuminate/pagination, illuminate/pipeline, illuminate/process, illuminate/queue, illuminate/redis, illuminate/reflection, illuminate/routing, illuminate/session, illuminate/support, illuminate/testing, illuminate/translation, illuminate/validation, illuminate/view, spatie/once
+PHP 8.5.13, mongodb extension 2.5.10
+db version v8.0.17
+0c3f028c6dd78ba8ef1bed3ed714b1ef4097f5ee670bde04575d6b691e4ac771  tests/QueryTest.php
+df5585512562c6975d88d4d381463e39c00787e90c545dc876f2923eb2032434  src/Eloquent/Builder.php
+c9487f1575acfaf04bddf077b6bb6c03be005322db3e80c8da7edbe9cbaf52d2  src/Query/Builder.php
+fd227cbfe507575d339e3ddd93f2fe51c6dd9d1b7e0ca73e9a19caffe2287faa  vendor/laravel/framework/src/Illuminate/Database/Eloquent/Builder.php
+about to fork child process, waiting until server is ready for connections.
+forked process: 288
+child process started successfully, parent exiting
+PHPUnit 12.5.48 by Sebastian Bergmann and contributors.
+
+Runtime:       PHP 8.5.13
+Configuration: /work/phpunit.xml.dist
+
+.                                                                   1 / 1 (100%)
+
+Time: 00:00.075, Memory: 38.50 MB
+
+OK, but there were issues!
+Tests: 1, Assertions: 9, PHPUnit Deprecations: 1.
+
+13.46.0 / SHA-256 of 116 sorted-key non-Laravel lock records: fc2e5828b34ba454d5830620e4d16959ce34fb418c708dc9967283172de24305
+name     : laravel/framework
+descrip. : The Laravel Framework.
+keywords : framework, laravel
+versions : * v13.46.0
+released : 2026-12-08, this week
+type     : library
+license  : MIT License (MIT) (OSI approved) https://spdx.org/licenses/MIT.html#licenseText
+homepage : https://laravel.com
+source   : [git] https://github.com/laravel/framework.git 7129f8a374a0fa604800440050edb827a3d9113e
+dist     : [zip] https://api.github.com/repos/laravel/framework/zipball/7129f8a374a0fa604800440050edb827a3d9113e 7129f8a374a0fa604800440050edb827a3d9113e
+path     : /work/vendor/laravel/framework
+names    : laravel/framework, psr/container-implementation, psr/log-implementation, psr/simple-cache-implementation, illuminate/auth, illuminate/broadcasting, illuminate/bus, illuminate/cache, illuminate/collections, illuminate/concurrency, illuminate/conditionable, illuminate/config, illuminate/console, illuminate/container, illuminate/contracts, illuminate/cookie, illuminate/database, illuminate/encryption, illuminate/events, illuminate/filesystem, illuminate/hashing, illuminate/http, illuminate/image, illuminate/json-schema, illuminate/log, illuminate/macroable, illuminate/mail, illuminate/notifications, illuminate/pagination, illuminate/pipeline, illuminate/process, illuminate/queue, illuminate/redis, illuminate/reflection, illuminate/routing, illuminate/session, illuminate/support, illuminate/testing, illuminate/translation, illuminate/validation, illuminate/view, spatie/once
+PHP 8.5.13, mongodb extension 2.5.10
+db version v8.0.17
+0c3f028c6dd78ba8ef1bed3ed714b1ef4097f5ee670bde04575d6b691e4ac771  tests/QueryTest.php
+df5585512562c6975d88d4d381463e39c00787e90c545dc876f2923eb2032434  src/Eloquent/Builder.php
+c9487f1575acfaf04bddf077b6bb6c03be005322db3e80c8da7edbe9cbaf52d2  src/Query/Builder.php
+896e995280baa932257d0b3207a837d61555b16ad2b30b1aac8259b006bfbbcc  vendor/laravel/framework/src/Illuminate/Database/Eloquent/Builder.php
+about to fork child process, waiting until server is ready for connections.
+forked process: 288
+child process started successfully, parent exiting
+PHPUnit 12.5.48 by Sebastian Bergmann and contributors.
+
+Runtime:       PHP 8.5.13
+Configuration: /work/phpunit.xml.dist
+
+F                                                                   1 / 1 (100%)
+
+Time: 00:00.068, Memory: 38.50 MB
+
+There was 1 failure:
+
+1) MongoDB\Laravel\Tests\QueryTest::testWhereNot
+Failed asserting that actual size 9 matches expected size 6.
+
+/work/tests/QueryTest.php:186
+
+FAILURES!
+Tests: 1, Assertions: 6, Failures: 1, PHPUnit Deprecations: 1.
