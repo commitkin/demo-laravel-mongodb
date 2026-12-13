@@ -20,3 +20,5 @@ Run `bash demo/replay.sh` from this branch with Docker, Git and curl. The script
 
 - [Separate local control](demo/evidence/candidate-with-fix.log) on Linux arm64. The [source-only patch](demo/source-only.patch) takes just `src/Eloquent/Builder.php` and `src/Query/Builder.php` from [MongoDB Laravel #3704](https://github.com/mongodb/laravel-mongodb/pull/3704) at `f2989adf3b1500c881ddc6f263f87d947f555c1e`. The new upstream test changes and workflow changes are excluded.
 - [Published ZIP comparison](demo/evidence/releases.log) on the same local system. Updating only Laravel from 13.45.0 to 13.46.0 kept all other locked records identical. The parent and introducing change above isolate the cause independently of the release comparison.
+
+- [Production comparison](demo/evidence/commitkin.log) on Linux amd64. The [App check](https://github.com/commitkin/demo-laravel-framework/pull/1/checks?check_run_id=151295565360) recorded a passing parent and two failures on the proposed merge. The candidate ZIP, dependency fingerprint and test file match the local control.

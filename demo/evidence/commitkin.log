@@ -1,0 +1,100 @@
+Production Commitkin comparison / Linux amd64 / job 151295576814
+https://github.com/commitkin/demo-laravel-framework/pull/1/checks?check_run_id=151295565360
+https://github.com/commitkin/demo-laravel-mongodb/actions/runs/49181605747/job/151295576814
+Consumer 4e1fbf5c1266391090cc3188aab75d2343626fc9 / MongoDB Laravel e1139ea4a503ed30bc5fd4eb76615244cb15cb28
+Base 2d3b2badb084a2b6bbf6c4a5b11b3a7a8e40de45 / Laravel 1302ed1b6172f16f570d4e259232d54238e6c490
+Head c9b605e4a25a5171d0274266b4b2fc746170b129 / Laravel 67becb733665b9eaffbd6c8b6357718fa2e0e58b
+Proposed merge 0003cb4993f152e6dd01cd8c8b912170a16b7d05
+vendor/bin/phpunit --filter testWhereNot$ tests/QueryTest.php
+
+Workflow excerpts in execution order. Timestamps and job prefixes removed.
+Each section starts with setup output and ends with the runner's PHPUnit result.
+
+Parent
+| PHP 8.5.13, mongodb extension 2.5.10
+| db version v8.0.17
+| 0c3f028c6dd78ba8ef1bed3ed714b1ef4097f5ee670bde04575d6b691e4ac771  tests/QueryTest.php
+| df5585512562c6975d88d4d381463e39c00787e90c545dc876f2923eb2032434  src/Eloquent/Builder.php
+| c9487f1575acfaf04bddf077b6bb6c03be005322db3e80c8da7edbe9cbaf52d2  src/Query/Builder.php
+| fd227cbfe507575d339e3ddd93f2fe51c6dd9d1b7e0ca73e9a19caffe2287faa  vendor/laravel/framework/src/Illuminate/Database/Eloquent/Builder.php
+| about to fork child process, waiting until server is ready for connections.
+| forked process: 325
+| child process started successfully, parent exiting
+COMMITKIN_PACKAGE {"artifact":"99674f56cd4b42bd04213723373394d45a057ff0391a8aea1cf668d58011236d","installed":"99674f56cd4b42bd04213723373394d45a057ff0391a8aea1cf668d58011236d","selected_version":"v13.45.0","dependencies":"acf5f3613d16a7405f4894ea1c963ca63f2fab8ad12dcd5b4d891c15aaa2d494"}
+COMMITKIN_TEST_START
+| PHPUnit 12.5.48 by Sebastian Bergmann and contributors.
+|
+| Runtime:       PHP 8.5.13
+| Configuration: /work/phpunit.xml.dist
+|
+| .                                                                   1 / 1 (100%)
+|
+| Time: 00:00.143, Memory: 38.50 MB
+|
+| OK, but there were issues!
+| Tests: 1, Assertions: 9, PHPUnit Deprecations: 1.
+COMMITKIN_RESULTS {"passed":1,"failures":[]}
+
+Proposed merge
+| PHP 8.5.13, mongodb extension 2.5.10
+| db version v8.0.17
+| 0c3f028c6dd78ba8ef1bed3ed714b1ef4097f5ee670bde04575d6b691e4ac771  tests/QueryTest.php
+| df5585512562c6975d88d4d381463e39c00787e90c545dc876f2923eb2032434  src/Eloquent/Builder.php
+| c9487f1575acfaf04bddf077b6bb6c03be005322db3e80c8da7edbe9cbaf52d2  src/Query/Builder.php
+| 94a3118f76b78c5e66d21fa13efc797eefaf6478ad53d2fba03c3398e276a8dc  vendor/laravel/framework/src/Illuminate/Database/Eloquent/Builder.php
+| about to fork child process, waiting until server is ready for connections.
+| forked process: 325
+| child process started successfully, parent exiting
+COMMITKIN_PACKAGE {"artifact":"11b87bb1697dcaf11e001c064cc766d1d2279977f003dfb892d637d960456e85","installed":"11b87bb1697dcaf11e001c064cc766d1d2279977f003dfb892d637d960456e85","selected_version":"v13.45.0","dependencies":"acf5f3613d16a7405f4894ea1c963ca63f2fab8ad12dcd5b4d891c15aaa2d494"}
+COMMITKIN_TEST_START
+| PHPUnit 12.5.48 by Sebastian Bergmann and contributors.
+|
+| Runtime:       PHP 8.5.13
+| Configuration: /work/phpunit.xml.dist
+|
+| F                                                                   1 / 1 (100%)
+|
+| Time: 00:00.142, Memory: 38.50 MB
+|
+| There was 1 failure:
+|
+| 1) MongoDB\Laravel\Tests\QueryTest::testWhereNot
+| Failed asserting that actual size 9 matches expected size 6.
+|
+| /work/tests/QueryTest.php:186
+|
+| FAILURES!
+| Tests: 1, Assertions: 6, Failures: 1, PHPUnit Deprecations: 1.
+COMMITKIN_RESULTS {"passed":0,"failures":["MongoDB\\Laravel\\Tests\\QueryTest::testWhereNot MongoDB\\Laravel\\Tests\\QueryTest::testWhereNot\nFailed asserting that actual size 9 matches expected size 6.\n\n\/work\/tests\/QueryTest.php:186"]}
+
+Proposed merge retry
+| PHP 8.5.13, mongodb extension 2.5.10
+| db version v8.0.17
+| 0c3f028c6dd78ba8ef1bed3ed714b1ef4097f5ee670bde04575d6b691e4ac771  tests/QueryTest.php
+| df5585512562c6975d88d4d381463e39c00787e90c545dc876f2923eb2032434  src/Eloquent/Builder.php
+| c9487f1575acfaf04bddf077b6bb6c03be005322db3e80c8da7edbe9cbaf52d2  src/Query/Builder.php
+| 94a3118f76b78c5e66d21fa13efc797eefaf6478ad53d2fba03c3398e276a8dc  vendor/laravel/framework/src/Illuminate/Database/Eloquent/Builder.php
+| about to fork child process, waiting until server is ready for connections.
+| forked process: 325
+| child process started successfully, parent exiting
+COMMITKIN_PACKAGE {"artifact":"11b87bb1697dcaf11e001c064cc766d1d2279977f003dfb892d637d960456e85","installed":"11b87bb1697dcaf11e001c064cc766d1d2279977f003dfb892d637d960456e85","selected_version":"v13.45.0","dependencies":"acf5f3613d16a7405f4894ea1c963ca63f2fab8ad12dcd5b4d891c15aaa2d494"}
+COMMITKIN_TEST_START
+| PHPUnit 12.5.48 by Sebastian Bergmann and contributors.
+|
+| Runtime:       PHP 8.5.13
+| Configuration: /work/phpunit.xml.dist
+|
+| F                                                                   1 / 1 (100%)
+|
+| Time: 00:00.140, Memory: 38.50 MB
+|
+| There was 1 failure:
+|
+| 1) MongoDB\Laravel\Tests\QueryTest::testWhereNot
+| Failed asserting that actual size 9 matches expected size 6.
+|
+| /work/tests/QueryTest.php:186
+|
+| FAILURES!
+| Tests: 1, Assertions: 6, Failures: 1, PHPUnit Deprecations: 1.
+COMMITKIN_RESULTS {"passed":0,"failures":["MongoDB\\Laravel\\Tests\\QueryTest::testWhereNot MongoDB\\Laravel\\Tests\\QueryTest::testWhereNot\nFailed asserting that actual size 9 matches expected size 6.\n\n\/work\/tests\/QueryTest.php:186"]}
